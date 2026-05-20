@@ -1,0 +1,13 @@
+# Loaded at the start of every reproduction task (spec §0.1 — CRITICAL).
+# Goal: reproduce PURELY from the paper text; never consult official/3rd-party code.
+paper_id: "SASRec_2018"
+blacklisted_repos:
+  - "https://github.com/kang205/SASRec"
+  - "https://github.com/pmixer/SASRec.pytorch"
+blacklisted_keywords:
+  - "SASRec official implementation"
+  - "SASRec github"
+blocked_actions:
+  - git_clone
+  - web_fetch_code
+  - search_implementation

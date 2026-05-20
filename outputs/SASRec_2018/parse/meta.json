@@ -1,0 +1,9 @@
+{
+  "skill": "parse",
+  "timestamp": "2026-05-19T14:02:16Z",
+  "input_hash": "b7c6f437",
+  "output_hash": "877d75f2",
+  "status": "success",
+  "wall_time_seconds": 0.0,
+  "blacklist_violations": 0
+}

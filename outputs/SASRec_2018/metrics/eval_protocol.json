@@ -1,0 +1,50 @@
+{
+  "metrics": [
+    {
+      "name": "HR",
+      "k_values": [
+        10
+      ]
+    },
+    {
+      "name": "NDCG",
+      "k_values": [
+        10
+      ]
+    }
+  ],
+  "eval_protocol": {
+    "type": "sampled_ranking",
+    "filter_train_items": true,
+    "sampled_negatives": 100,
+    "confidence": "explicit"
+  },
+  "num_runs": 1,
+  "reports_std": false,
+  "results_table": {
+    "ML-1M": {
+      "ProposedMethod": {
+        "HR@10": 0.8245,
+        "NDCG@10": 0.5905
+      },
+      "GRU4Rec": {
+        "HR@10": 0.7501,
+        "NDCG@10": 0.5513
+      }
+    },
+    "Amazon-Beauty": {
+      "ProposedMethod": {
+        "HR@10": 0.4854,
+        "NDCG@10": 0.3219
+      },
+      "GRU4Rec": {
+        "HR@10": 0.3949,
+        "NDCG@10": 0.2556
+      }
+    }
+  },
+  "improvement_claims": {
+    "ML-1M": "~9.9% HR@10 improvement over GRU4Rec",
+    "Amazon-Beauty": "~22.9% HR@10 improvement over GRU4Rec"
+  }
+}

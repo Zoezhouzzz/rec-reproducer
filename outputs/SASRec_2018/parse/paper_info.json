@@ -1,0 +1,103 @@
+{
+  "paper_id": "SASRec_2018",
+  "title": "Self-Attentive Sequential Recommendation",
+  "architecture": {
+    "type": "sequential",
+    "encoder": "transformer",
+    "prediction": "dot_product",
+    "innovation": "self-attention over user interaction sequence",
+    "base_framework": "PyTorch_custom",
+    "confidence": "explicit"
+  },
+  "hyperparams": {
+    "lr": {
+      "value": 0.001,
+      "confidence": "explicit"
+    },
+    "embed_dim": {
+      "value": 64,
+      "confidence": "explicit"
+    },
+    "num_layers": {
+      "value": 2,
+      "confidence": "explicit"
+    },
+    "num_heads": {
+      "value": 1,
+      "confidence": "inferred_text",
+      "source": "single-head reported in text"
+    },
+    "dropout": {
+      "value": 0.2,
+      "confidence": "explicit"
+    },
+    "batch_size": {
+      "value": 128,
+      "confidence": "explicit"
+    },
+    "max_seq_len": {
+      "value": 50,
+      "confidence": "explicit"
+    },
+    "neg_samples": {
+      "value": 1,
+      "confidence": "inferred_convention"
+    }
+  },
+  "optimizer": {
+    "type": "Adam",
+    "weight_decay": {
+      "value": 0.0,
+      "confidence": "missing"
+    },
+    "scheduler": {
+      "type": "none",
+      "confidence": "missing"
+    }
+  },
+  "datasets": [
+    {
+      "name": "ML-1M",
+      "stats": {
+        "users": 6040,
+        "items": 3706,
+        "interactions": 1000209,
+        "density": "4.47%"
+      },
+      "filtering": "5-core",
+      "split": "leave-one-out",
+      "confidence": "explicit"
+    },
+    {
+      "name": "Amazon-Beauty",
+      "stats": {
+        "users": 22363,
+        "items": 12101,
+        "interactions": 198502
+      },
+      "filtering": "5-core",
+      "split": "leave-one-out",
+      "confidence": "explicit"
+    }
+  ],
+  "training": {
+    "epochs": {
+      "value": 200,
+      "confidence": "explicit"
+    },
+    "early_stopping": {
+      "patience": 20,
+      "metric": "NDCG@10",
+      "confidence": "inferred_text"
+    },
+    "loss": "binary cross-entropy (next-item)",
+    "seed": {
+      "value": null,
+      "confidence": "missing"
+    }
+  },
+  "missing_critical": [
+    "weight_decay not specified",
+    "random seed not reported"
+  ]
+}

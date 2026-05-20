@@ -1,0 +1,36 @@
+{
+  "confidence_summary": {
+    "total_params": 13,
+    "explicit": 7,
+    "table": 0,
+    "inferred_text": 2,
+    "inferred_convention": 1,
+    "missing": 3,
+    "explicit_ratio": 0.538,
+    "confidence_score": 0.685,
+    "weakest_links": [
+      {
+        "param": "weight_decay",
+        "confidence": "missing",
+        "sensitivity": "medium"
+      },
+      {
+        "param": "scheduler",
+        "confidence": "missing",
+        "sensitivity": "unknown"
+      },
+      {
+        "param": "seed",
+        "confidence": "missing",
+        "sensitivity": "low"
+      },
+      {
+        "param": "neg_samples",
+        "confidence": "inferred_convention",
+        "sensitivity": "medium"
+      }
+    ],
+    "auto_adjusted": [],
+    "eval_protocol_confidence": "explicit"
+  }
+}

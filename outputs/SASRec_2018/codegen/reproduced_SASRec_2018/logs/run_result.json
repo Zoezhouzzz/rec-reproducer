@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "dataset": "ML-1M",
+  "n_items": 200,
+  "stats_match": {
+    "match": false,
+    "warnings": [
+      "users: reported=6040 computed=300 dev=95% (>10%)",
+      "items: reported=3706 computed=200 dev=95% (>10%)",
+      "interactions: reported=1000209 computed=3431 dev=100% (>10%)"
+    ]
+  },
+  "final_metrics": {
+    "ML-1M": {
+      "HR@10": 0.126667,
+      "NDCG@10": 0.052135
+    }
+  },
+  "total_epochs": 36,
+  "best_epoch": 16,
+  "best_val_score": 0.0531,
+  "training_time_hours": 0.0027
+}

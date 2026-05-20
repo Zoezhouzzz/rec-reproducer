@@ -1,0 +1,9 @@
+{
+  "model_name": "sasrec",
+  "notes": [
+    "Self-attention blocks stacked num_layers times (paper §3.2).",
+    "Causal mask enforces left-to-right attention over the sequence.",
+    "Prediction = dot product between final hidden state and item embeddings."
+  ],
+  "uses_template": true
+}

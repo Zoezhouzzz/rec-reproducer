@@ -1,0 +1,61 @@
+{
+  "project_dir": "/Users/zoe/Desktop/科研/project6-agent for rs/reference-framework/paper-reproduce/rec-reproducer/outputs/SASRec_2018/codegen/reproduced_SASRec_2018",
+  "tech_plan": {
+    "framework": "PyTorch_custom",
+    "rationale": "Sequential / Transformer-based -> pure PyTorch (spec §3a table)",
+    "dependencies": [
+      "torch>=2.0",
+      "numpy",
+      "pyyaml",
+      "tqdm"
+    ],
+    "python_version": "3.10",
+    "entrypoint": "run.py"
+  },
+  "sanity_check": {
+    "import_check": "pass",
+    "forward_pass": "pass",
+    "mini_train": {
+      "pass": true,
+      "initial_loss": 6.60947,
+      "final_loss": 6.60947
+    },
+    "eval_dry_run": "pass",
+    "total_fix_rounds": 0,
+    "fixes_applied": []
+  },
+  "confidence_summary": {
+    "total_params": 13,
+    "explicit": 7,
+    "table": 0,
+    "inferred_text": 2,
+    "inferred_convention": 1,
+    "missing": 3,
+    "explicit_ratio": 0.538,
+    "confidence_score": 0.685,
+    "weakest_links": [
+      {
+        "param": "weight_decay",
+        "confidence": "missing",
+        "sensitivity": "medium"
+      },
+      {
+        "param": "scheduler",
+        "confidence": "missing",
+        "sensitivity": "unknown"
+      },
+      {
+        "param": "seed",
+        "confidence": "missing",
+        "sensitivity": "low"
+      },
+      {
+        "param": "neg_samples",
+        "confidence": "inferred_convention",
+        "sensitivity": "medium"
+      }
+    ],
+    "auto_adjusted": [],
+    "eval_protocol_confidence": "explicit"
+  }
+}

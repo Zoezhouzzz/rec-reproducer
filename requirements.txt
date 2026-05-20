@@ -1,0 +1,8 @@
+# Control plane is stdlib-only by design (orchestrator + skills + common).
+# These are optional: PyYAML gives real YAML parsing (a mini-parser is the
+# fallback); the rest are needed only to actually train a reproduced project.
+pyyaml>=6.0          # optional — mini YAML fallback used if absent
+torch>=2.0           # needed by generated projects / Skill 3e+4 real run
+numpy
+tqdm
+anthropic>=0.39      # optional — only for --mode api (spec §9 Version 2)

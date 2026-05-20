@@ -1,0 +1,4 @@
+[2026-05-19T14:02:16Z] === pipeline start (mode=mock, resume_from='None') ===
+[2026-05-19T14:02:31Z] === pipeline done: failed ===
+[2026-05-19T14:02:31Z] === pipeline start (mode=mock, resume_from='evaluate') ===
+[2026-05-19T14:02:31Z] === pipeline done: failed ===

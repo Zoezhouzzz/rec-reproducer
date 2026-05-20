@@ -1,0 +1,18 @@
+{
+  "execution_mode": "local",
+  "status": "completed",
+  "conda_env": "repro_SASRec_2018",
+  "total_epochs": 36,
+  "best_epoch": 16,
+  "training_time_hours": 0.0027,
+  "gpu_peak_memory_mb": 0,
+  "debug_rounds": 0,
+  "llm_debug_calls": 0,
+  "errors_encountered": [],
+  "final_metrics": {
+    "ML-1M": {
+      "HR@10": 0.126667,
+      "NDCG@10": 0.052135
+    }
+  }
+}

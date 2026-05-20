@@ -1,0 +1,33 @@
+# Global configuration (spec §1, §Skill4).
+
+execution:
+  mode: "local"                 # "local" | "remote"
+
+  local:
+    conda_path: "~/anaconda3"
+    gpu_ids: [0]
+
+  remote:
+    host: "gpu-server.lab.edu"
+    user: "researcher"
+    port: 22
+    key_file: "~/.ssh/id_rsa"
+    conda_path: "/home/researcher/anaconda3"
+    gpu_ids: [0, 1]
+    workspace: "/home/researcher/reproductions"
+
+  timeout_hours: 24
+  checkpoint_every_n_epochs: 10
+
+# Retry budget (spec §8)
+retries:
+  schema_mismatch: 3
+  import_failure: 2
+  shape_error: 3
+  oom: 2
+  nan_loss: 2
+  timeout: 1
+
+llm:
+  backend: "cli"                # cli | api | mock ; cli auto-falls-back to mock
+  system_prompt_cache: true

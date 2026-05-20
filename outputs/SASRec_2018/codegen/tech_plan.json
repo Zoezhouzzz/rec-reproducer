@@ -1,0 +1,12 @@
+{
+  "framework": "PyTorch_custom",
+  "rationale": "Sequential / Transformer-based -> pure PyTorch (spec §3a table)",
+  "dependencies": [
+    "torch>=2.0",
+    "numpy",
+    "pyyaml",
+    "tqdm"
+  ],
+  "python_version": "3.10",
+  "entrypoint": "run.py"
+}

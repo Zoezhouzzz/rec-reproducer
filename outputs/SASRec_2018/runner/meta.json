@@ -1,0 +1,9 @@
+{
+  "skill": "runner",
+  "timestamp": "2026-05-19T14:02:31Z",
+  "input_hash": "ff3bcf12",
+  "output_hash": "fac42ae1",
+  "status": "success",
+  "wall_time_seconds": 11.563,
+  "blacklist_violations": 0
+}

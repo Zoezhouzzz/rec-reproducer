@@ -1,0 +1,19 @@
+{
+  "ML-1M": {
+    "HR@10": {
+      "paper_value": 0.8245,
+      "reproduced_value": 0.126667,
+      "relative_error": -0.846371,
+      "relative_error_pct": "-84.64%",
+      "verdict": "failed"
+    },
+    "NDCG@10": {
+      "paper_value": 0.5905,
+      "reproduced_value": 0.052135,
+      "relative_error": -0.91171,
+      "relative_error_pct": "-91.17%",
+      "verdict": "failed"
+    },
+    "dataset_verdict": "failed"
+  }
+}

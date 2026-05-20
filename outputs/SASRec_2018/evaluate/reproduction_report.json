@@ -1,0 +1,43 @@
+{
+  "paper_id": "SASRec_2018",
+  "paper_title": "Self-Attentive Sequential Recommendation",
+  "overall_verdict": "failed",
+  "comparison": {
+    "ML-1M": {
+      "HR@10": {
+        "paper_value": 0.8245,
+        "reproduced_value": 0.126667,
+        "relative_error": -0.846371,
+        "relative_error_pct": "-84.64%",
+        "verdict": "failed"
+      },
+      "NDCG@10": {
+        "paper_value": 0.5905,
+        "reproduced_value": 0.052135,
+        "relative_error": -0.91171,
+        "relative_error_pct": "-91.17%",
+        "verdict": "failed"
+      },
+      "dataset_verdict": "failed",
+      "failure_attribution": {
+        "most_likely_cause": "mixed",
+        "detail": "If reproduced metrics deviate, the dominant risk is the sampled vs full ranking choice and the negative-sample count.",
+        "supporting_evidence": [
+          "absolute HR@10 magnitude is regime-sensitive to #negatives",
+          "missing weight_decay / seed add variance"
+        ]
+      }
+    }
+  },
+  "confidence_factors": {
+    "hyperparams_explicit_ratio": 0.538,
+    "hyperparams_missing_count": 3,
+    "eval_protocol_confidence": "explicit",
+    "confidence_score": 0.685
+  },
+  "recommendations": [
+    "Re-run with full ranking to bracket the metric",
+    "Sweep seeds and report mean ± std",
+    "Search supplementary for missing hyper-params"
+  ]
+}
